@@ -1,0 +1,102 @@
+/* MAIN LAYOUT */
+.checkout-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px;
+  align-items: flex-start;
+}
+
+.checkout-left {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.checkout-right {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* FORM SECTIONS */
+.checkout-section {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  background: white;
+}
+
+/* FIX INPUT WIDTHS */
+.checkout-input {
+  width: 100%;
+  max-width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+/* CARD NUMBER + ICON */
+.card-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.card-number-input {
+  padding-right: 45px; /* space for icon */
+}
+
+.card-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  width: 32px;
+  transform: translateY(-50%);
+  opacity: 0.8;
+}
+
+/* SUMMARY */
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+}
+
+.total-row {
+  margin-top: 12px;
+}
+
+/* BUTTONS */
+.place-order-button {
+  padding: 15px;
+  background: black;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.paypal-button {
+  padding: 12px;
+  background: #ffc439;
+  color: #111;
+  border-radius: 6px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.err {
+  color: red;
+}
+
+*{
+     font-family: "Inter", sans-serif;
+
+}

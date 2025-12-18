@@ -1,0 +1,272 @@
+/* Make page match HomePage spacing */
+.page-spacer {
+  height: 40px;
+}
+
+.details-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Align with HomePage topbar */
+.details-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Perfect alignment under search bar */
+.details-container {
+  width: 85%;
+  max-width: 1400px;
+  margin: -10px auto 0 !important; /* pulls content upward */
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+/* === Book Info === */
+.book-info {
+  display:flex;
+    align-items:start;
+    justify-content:center;
+    padding:30px;
+    position:absolute;
+}
+
+
+.details{
+    display:flex;
+    align-items:start;
+    justify-content:center;
+    max-width:100vw;
+    padding:30px;
+    flex-direction:column;
+}
+
+.price{
+  color:rgb(231, 63, 63);
+}
+.details-cover {
+   display:flex;
+    justify-content:center;
+}
+
+.book-info h1 {
+  font-size: 2rem;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+
+
+.author {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+
+
+.price {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.desc {
+  margin-top: 10px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* === Reviews Section === */
+.reviews-section {
+  width: 100%;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-top:90vh;
+  position:relative;
+ 
+}
+
+/* Summary */
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.review-header .average {
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: #f5b50a;
+}
+
+.average-main{
+  margin-top:10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #f5b50a;
+  padding:1px;
+}
+
+.count-main{
+   font-size: 0.9rem;
+  color: #777;
+  margin-left:10px;
+
+}
+.review-header .count {
+  font-size: 1rem;
+  color: #777;
+}
+
+/* Stars */
+.star-row {
+  display: flex;
+  gap: 6px;
+  font-size: 28px;
+  cursor: pointer;
+  margin: 8px 0 15px 0;
+}
+
+.star {
+  color: #ccc;
+  transition: color 0.18s ease, transform 0.15s ease;
+}
+
+.star:hover,
+.star.filled {
+  color: #f5b50a;
+  transform: scale(1.15);
+}
+
+/* Review Form */
+.review-form textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  resize: vertical;
+}
+
+.submit-btn {
+  background: #4a6cf7;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 7px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.submit-btn:hover {
+  background: #3555d1;
+}
+
+.sort-row {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.sort-row select {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Review Cards */
+.review-list {
+  margin-top: 25px;
+}
+
+.review-card {
+  background: #f9f9ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.review-stars {
+  color: #f5b50a;
+  font-size: 18px;
+}
+
+.review-user {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.review-comment {
+  margin-top: 5px;
+  font-size: 0.95rem;
+}
+
+.review-date {
+  font-size: 0.85rem;
+  color: #888;
+  margin-top: 5px;
+}
+
+.addcart{
+    width:20rem;
+    height:3rem;
+    color:white;
+    background: #0062cb;
+    padding:10px;
+    margin-top:10px;
+    font-size:1rem;
+}
+
+.addcart:hover,.back-bttn:hover{
+    cursor:pointer;
+    transform:translateY(-0.2rem);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+.back-bttn{
+    font-size:1rem;
+    background-color:rgb(255, 80, 80);
+    color:white;
+    width:4rem;
+    border-radius:25px;
+    margin-top:10px;
+    margin-left:50px;
+}
+
+.half-star{
+  font-size:1rem;
+  padding:5px;
+}
+
+nobr{
+  white-space:nowrap;
+}
+
+.count{
+  white-space:nowrap;
+  padding:10px;
+}
+
+.book-img-container{
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding:2rem;
+  border-radius:4px;
+}
+
+*{
+   font-family: "Inter", sans-serif;
+
+}

@@ -1,0 +1,147 @@
+.catalogue-wrapper {
+  text-align: center;
+}
+
+.catalogue-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.catalogue-container {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.filter-sidebar {
+  width: 220px;
+  background: none; 
+}
+.filter-title {
+    font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+  color: #333;
+}
+.filter-box {
+  display: flex;
+  flex-direction: column;
+ 
+  overflow: hidden; /* makes stacked boxes look seamless */
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+.filter-title {
+  text-align: left;
+  margin-left: 0.5rem;
+}
+
+.filter-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  cursor: pointer;
+  
+}
+
+.filter-item::after {
+  content: "+";
+  font-size: 1.3rem;
+  color: #555;
+}
+
+.filter-item:hover {
+  background: #f5f7ff;
+}
+
+.filter-item:last-child {
+  border-bottom: none;
+}
+
+.filter-item:hover {
+  background: #f5f7ff; 
+}
+.filter-sidebar h3 {
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.filter-toggle {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 0.5rem 0;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.catalogue-content {
+  flex: 1;
+}
+
+.catalogue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 2rem; 
+  justify-items: center;
+}
+
+
+.price-dropdown{
+  padding:5px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  position:relative;
+  margin-left:20px;
+  font-size:1rem;
+  color:rgb(36, 36, 36);
+
+  }
+
+input[type="checkbox"] {
+  margin-right:20px;
+  accent-color: rgb(255, 110, 110);
+ width:1rem;
+  height:1rem;
+}
+
+
+.reset-filters{
+  font-size:1rem;
+    border: none;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 150ms ease;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    margin-top:20px;
+    display:flex;
+
+}
+
+.reset-filters:hover{
+  transform:translateY(-0.1rem);
+  
+}

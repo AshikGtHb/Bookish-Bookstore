@@ -1,0 +1,66 @@
+.history-container {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.history-title {
+  font-size: 28px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.history-empty {
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  
+}
+
+*{
+  font-family:'Inter';
+}
+
+.history-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 12px;
+  background: white;
+}
+
+.history-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  margin-top:20px;
+}
+
+.label {
+  font-weight: 600;
+}
+
+.history-items {
+  margin-top: 1px;
+}
+
+.history-items ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+
+.return-shopping{
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  background: black;
+  color: white;
+}
